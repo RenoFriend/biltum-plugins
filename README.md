@@ -6,7 +6,9 @@ Claude's user-installed marketplace flow is available on paid personal and Team 
 
 Team-wide distribution is a separate owner-controlled workflow. Organization GitHub sync requires a private/internal repository; this public repository is not that organization source. Owners can use Claude's supported central upload/update path instead. Individual marketplace installation and organization-wide sync must not be treated as the same feature.
 
-Do not assume an automatic-refresh interval or a “Sync automatically” control on every account. Use the update controls Claude actually provides, and verify the new plugin version and Skill content. Personal and Team automatic refresh still require a real two-version acceptance test.
+For a GitHub marketplace you personally added, turn on **Sync automatically** in its marketplace controls, or use **Check for updates** to request a sync. Claude documents that installed plugins receive the new version on your account after the source syncs, without accepting each update. After syncing, start a fresh chat or task and verify the installed version and Skill content. See [Claude's plugin update instructions](https://claude.com/docs/plugins/overview#manage-installed-plugins).
+
+No fixed refresh interval is documented. Organization-managed marketplaces have separate settings. Personal and Team automatic refresh still require a real two-version acceptance test for Biltum.
 
 Bring your saved Biltum job into Claude or ChatGPT without attaching Job Files. Find a job, read its scan narration, measurements, photos and documents, and consult its saved Company Profile. Ask to save a scope correction as a job note or rename a scan. Original capture evidence stays intact.
 
