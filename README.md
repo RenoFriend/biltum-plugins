@@ -2,7 +2,7 @@
 
 ## Managed installation
 
-Claude's user-installed marketplace flow is available on paid personal and Team accounts, subject to organization policy. When this marketplace is published, add `RenoFriend/biltum-plugins` through Claude's Add marketplace flow and install Biltum. Previously uploaded ZIPs do not automatically become marketplace installations. Verify the managed copy before disabling a duplicate ZIP; preserve working Biltum and JobTread connections.
+Claude's user-installed marketplace flow is available on paid personal and Team accounts, subject to organization policy. Add `RenoFriend/biltum-plugins` through Claude's Add marketplace flow and install Biltum. Previously uploaded ZIPs do not automatically become marketplace installations. Verify the managed copy before disabling a duplicate ZIP; preserve working Biltum and JobTread connections.
 
 Team-wide distribution is a separate owner-controlled workflow. Organization GitHub sync requires a private/internal repository; this public repository is not that organization source. Owners can use Claude's supported central upload/update path instead. Individual marketplace installation and organization-wide sync must not be treated as the same feature.
 
@@ -16,7 +16,7 @@ Connect Biltum and sign in through JobTread using your existing Biltum account. 
 
 Follow [the current setup guide](https://mcp.biltum.com/) for your Claude account. Use `https://mcp.biltum.com/mcp`. Adding the connector may open Biltum sign-in automatically; otherwise choose Biltum → Connect in your own Connectors list. On Claude Team, a workspace owner adds the connector once, then each person signs in individually. Organization “Set up auto-connect” is not required; OAuth automatic registration is a different setting. Keep an existing working Biltum connection.
 
-On supported accounts, the connector also provides these same four Skills. Availability depends on Claude’s beta, client and workspace settings; Team owners may need to enable connector-delivered Skills. The plugin ZIP is a separate way to install the bundled Skills in supported Claude clients. A ZIP does not bypass organization connector access or approval policies.
+On supported accounts, the connector also provides workflow Skills. Availability depends on Claude’s beta, client and workspace settings; Team owners may need to enable connector-delivered Skills. The plugin ZIP is a separate way to install the bundled Skills in supported Claude clients. A ZIP does not bypass organization connector access or approval policies.
 
 For budget writing, also connect JobTread's official connector. Ask to write the budget for the exact job using its Biltum scans. Biltum supplies the saved job evidence and the same budget and measurement-report instructions used in Job Files. The separate JobTread connector performs authorized budget changes and reads back their result. The workflow includes the measurement report when the chat has working file-generation tools.
 
@@ -27,6 +27,10 @@ You can also say “Connect Quick Scan Kitchen to job #123” or “Unlink Quick
 Current authorized customer consultations are read separately from scan files, so their own permissions and deletion state remain effective. Recording times are used when the saved source supplies them; unknown chronology is disclosed. Where supported, original Apple text-model heights/elevations are matched to the saved numerical plan and supplied as optional JSON evidence. Unmatched objects, unsupported models and original video playback remain unavailable; saved images/frames can be read instead. Unsupported files are reported rather than treated as inspected.
 
 The connector sends the requested job evidence and tool results to the chat provider you connect. Its encrypted server state holds the account session used to enforce your current Biltum permissions. Account credentials and private storage access keys are never included in this plugin package or tool results. Disconnect the connection to revoke its Biltum credentials.
+
+## Help in chat
+
+Ask Biltum how to capture a job, use Quick Scans, export Job Files, or set up Claude and JobTread. The bundled biltum-help Skill explains product use and Team approval settings without starting job work. For a job request, Claude should acknowledge the requested action and supplied sources/destination, then report the evidence it actually finds and any missing or unread files. CSV/read-only requests stay in the chat.
 
 ## Updates
 

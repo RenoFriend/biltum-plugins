@@ -7,7 +7,7 @@
     {
       "name": "biltum",
       "source": "./",
-      "version": "0.4.36",
+      "version": "0.4.38",
       "description": "Use saved Biltum jobs, narration and measurements in chat; save requested scope notes and prepare budgets with your JobTread connection."
     }
   ]

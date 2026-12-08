@@ -3,6 +3,8 @@ name: manage-job
 description: Use when the user asks to find a Biltum job, review its saved scans or measurements, rename a scan, or save a scope correction as a job note.
 ---
 
+Briefly acknowledge the requested action and any sources or destination the user supplied before lookup. This is not another confirmation question. After lookup, report actual ready, missing or unread selected inputs and continue supported work with the available evidence. Do not invent a destination for a CSV/read-only draft, claim inventory is a content read, or say everything is available before verifying it. For general product or setup questions, use biltum-help without starting job work.
+
 Use Biltum's `find_jobs` to identify the exact company and job. Follow remaining pages when the search is incomplete. Ask only when the destination is genuinely ambiguous. Read `get_job_files` to identify its current scans and `get_job_notes` for later corrections. Use `read_job_file` for the selected saved evidence, following text pagination.
 
 For a named walkthrough, match its title and saved date in `saved_walkthroughs`, then use only that group's included `sources` identities. Physical Scan labels are not walkthrough numbers. Honor excluded sources; clarify duplicate titles or unavailable membership rather than substituting other walkthroughs or a job-wide ZIP. Membership lists identify sources; they do not prove file availability or that content was read.
