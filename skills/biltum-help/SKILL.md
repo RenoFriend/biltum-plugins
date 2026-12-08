@@ -7,6 +7,8 @@ Answer the user's Biltum question directly. If their goal is unclear, ask one us
 
 ## What Biltum is for
 
+Biltum's capture app is iOS-only, and Job Scan scanning needs supported hardware. Customers sign in through JobTread; no separate Biltum password or customer website login is needed.
+
 Biltum captures and organizes job evidence: Job Scan measurements, narration, conversations, photos, video and notes. Users can review scope or measurements, compare an existing budget, or request budget work using that evidence and their company's estimating context.
 
 - Open the intended job or Quick Scan, start or resume a walkthrough, capture the relevant Job Scan and narration/media, then save. Naming walkthroughs helps distinguish separate visits or areas.
