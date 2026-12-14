@@ -34,6 +34,10 @@ Ask Biltum how to capture a job, use Quick Scans, export Job Files, or set up Cl
 
 ## Updates
 
+Release 0.4.52 packages Biltum write rules 0.4.24, including the stop on pending or failed preparation. The installed package version and hosted server version are separate: a new server deployment does not update bundled Skills. This release brings the published package back into agreement with the tested hosted Skills; it does not change connector endpoints, access grants or personal approval settings.
+
+Before calling a release available to users, verify the hosted server, published package, and an actually refreshed Claude installation. Confirm the installed job-budget Skill contains the current write-rules version and prohibits drafting or writing while preparation is pending or failed. For an existing GitHub marketplace installation, use **Check for updates** and enable **Sync automatically** where available. Verify the new installed version, then use a fresh chat. A manually uploaded ZIP must be replaced through its supported update flow; it cannot receive GitHub updates. Organization-managed installations need their owner's update or sync. Preserve working connections and permissions throughout.
+
 Hosted connector fixes reach subsequent tool calls. An uploaded ZIP keeps the Skills packaged when it was installed; server updates do not rewrite that copy. Already-open chats can retain earlier context, so use a fresh chat after updating.
 
 Marketplace and organization-managed installations have their own update controls and policies. Verify the installed version and current Skill content after an update; automatic refresh has not yet been qualified for both personal and Team accounts. Keep working connections while changing the installation source.
