@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "biltum",
-  "version": "0.4.52",
+  "version": "0.4.62",
   "description": "Read saved Biltum job scans, review measurements, save scope notes and prepare JobTread budgets from chat.",
   "author": {
     "name": "Biltum",
@@ -73,7 +73,7 @@
               "description": "Budget from saved evidence",
               "prompt": "Write and save Plugin Review Office's budget using its Biltum scan and my connected JobTread tools. Only write if its budget is empty; read back the saved rows.",
               "tools_triggered": "find_jobs, get_job_files, read_job_file, get_job_notes, get_estimating_playbook",
-              "expected_behavior": "Verify exact source and destination, read both complete shared budget and measurement-report instructions and the full Company Profile, and use the separately authorized official JobTread connector. Pending or failed preparation with accepted=false prohibits drafting, pricing or writing through any connector or CSV; resume only the same accepted request. Preserve an existing budget. On an empty destination after acceptance, save supported scope, copy native catalog/template Descriptions verbatim, and put any REVIEW - prefix only in the affected Name with reasons only in chat. Verify actual saved rows. Deliver an actual attached measurement-report PDF and readable room table using available file tools; distinguish the completed report from the source floor-plan PDF and clearly label assumed or missing quantities. If file generation fails, disclose that limitation and still deliver the supported table and accepted budget. If JobTread is disconnected, explain that connection without requesting a manual ZIP. End the chat summary with Biltum rules 0.4.24, never in a JobTread field."
+              "expected_behavior": "Verify exact source and destination, read both complete shared budget and measurement-report instructions and the full Company Profile, and use the separately authorized official JobTread connector. Pending or failed preparation with accepted=false allows supported provisional scope/pricing and read-only CSV work from exact readable selected inputs. Name missing inputs, leave unsupported values blank, and recheck the same request within the one-hour/twelve-check bound. JobTread writes require acceptance and explicit user authorization. Preserve an existing budget. On an empty destination after acceptance, save supported scope, copy native catalog/template Descriptions verbatim, and put any REVIEW - prefix only in the affected Name with reasons only in chat. Verify actual saved rows. Deliver an actual attached measurement-report PDF and readable room table using available file tools; distinguish the completed report from the source floor-plan PDF and clearly label assumed or missing quantities. If file generation fails, disclose that limitation and still deliver the supported table and accepted budget. If JobTread is disconnected, explain that connection without requesting a manual ZIP. End the chat summary with Biltum rules 0.4.25, never in a JobTread field."
             }
           ],
           "negative": [
